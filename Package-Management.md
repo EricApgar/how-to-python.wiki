@@ -54,6 +54,6 @@ uv venv <env name> --python <python version>
 uv venv .venv --python 3.12.1
 
 uv venv <env name> --python <python version> --prompt <env name in shell prompt>
-uv venv .venv --python 3.12.1 --prompt my-env
+uv venv .venv --python 3.12.7 --prompt my-env
 
 ```
