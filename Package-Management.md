@@ -38,3 +38,12 @@ In the repo top level...
 ```
 uv init
 ```
+
+uv will create the following files:
+```
+├── .gitignore
+├── .python-version
+├── README.md
+├── main.py
+└── pyproject.toml
+```
