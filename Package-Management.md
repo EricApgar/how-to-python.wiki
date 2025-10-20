@@ -50,7 +50,10 @@ uv will create the following files:
 
 Create a virtual environment.
 ```
-uv venv <env name> --prompt <desired environment name for shell prompt> --python <python version>
-uv venv --prompt <desired environment name for shell prompt> --python <python version>
-uv venv --prompt .venv --python 3.12
+uv venv <env name> --python <python version>
+uv venv .venv --python 3.12.1
+
+uv venv <env name> --python <python version> --prompt <env name in shell prompt>
+uv venv .venv --python 3.12.1 --prompt my-env --python 3.12.7
+
 ```
