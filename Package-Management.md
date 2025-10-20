@@ -16,10 +16,12 @@ uv python list --all-versions
 
 Install a specific version of Python.
 ```
+uv python install <python version>
 uv python install 3.12.1
 ```
 
 Find where a specific version of Python is located on your system.
 ```
+uv python find <python version> --system
 uv python find 3.12.1 --system
 ```
