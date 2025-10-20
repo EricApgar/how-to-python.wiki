@@ -47,3 +47,9 @@ uv will create the following files:
 ├── main.py
 └── pyproject.toml
 ```
+
+Create a virtual environment.
+```
+uv venv --prompt <desired environment name for shell prompt> --python <python version>
+uv venv --prompt .venv --python 3.12
+```
