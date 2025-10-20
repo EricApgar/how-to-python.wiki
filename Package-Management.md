@@ -13,6 +13,16 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 tbd
 ```
 
+Create a config file to stop uv from auto-downloading python when you reference a version it doesn't have.
+```
+# Disable automatic interpreter downloads
+python-downloads = "manual"
+
+# (Optional) prefer system Pythons over uv-managed ones
+python-preference = "system"
+```
+
+
 ---
 
 List versions of Python uv can install.  
@@ -55,5 +65,11 @@ uv venv .venv --python 3.12.1
 
 uv venv <env name> --python <python version> --prompt <env name in shell prompt>
 uv venv .venv --python 3.12.7 --prompt my-env
-
 ```
+
+Change the version of python that is required.
+1. Adjust the python version specified in ```pyproject.toml```.
+0. ```uv python pin <python version>``` to update the ```.python-version``` file.
+    * Why ```uv sync``` won't update this and you have to change it with an additional command, I don't know.
+0. ```uv sync```.
+    * ```uv.lock``` should now be updated.
