@@ -8,6 +8,13 @@ I'm trying out this package manager.
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
+## Linux
+```
+tbd
+```
+
+---
+
 List versions of Python uv can install.  
 It shows you where the version of python is if you already have it installed on your machine which is nice.
 ```
@@ -24,4 +31,10 @@ Find where a specific version of Python is located on your system.
 ```
 uv python find <python version> --system
 uv python find 3.12.1 --system
+```
+
+Initialize a project (i.e. after cloning a repo, set up the project for management).  
+In the repo top level...
+```
+uv init
 ```
