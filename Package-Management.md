@@ -69,7 +69,9 @@ uv venv .venv --python 3.12.7 --prompt my-env
 
 Change the version of python that is required.
 1. Adjust the python version specified in ```pyproject.toml```.
-0. ```uv python pin <python version>``` to update the ```.python-version``` file.
+    * ```requires-python = "==3.12.*"```
+0. ```uv python pin 3.12.5 ``` to update the ```.python-version``` file.
     * Why ```uv sync``` won't update this and you have to change it with an additional command, I don't know.
+        * It's because all minor versions are *supposed* to work together, so you typically only enforce "3.12.*", or "3.5.*", etc. And pyproject.toml defines your *global (repo/project) needs*, while the ".python-version" defines your *local wants*. If you want to play with 3.12.3, or 3.12.8, it's totally up to you. But uv will enforce the global requirement while letting you set the local environment as long as it still follows the law of pyproject.toml.
 0. ```uv sync```.
     * ```uv.lock``` should now be updated.
