@@ -50,6 +50,18 @@ In the repo top level...
 uv init
 ```
 
+For creating a general application:
+```
+uv init --app
+```
+
+For creating a library (something is intended to be packaged and shared with a broader audience):
+```
+uv ini --lib
+```
+
+### TODO: What lib vs app actually changes in generated files.
+
 uv will create the following files:
 ```
 ├── .gitignore
