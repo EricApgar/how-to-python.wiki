@@ -88,3 +88,40 @@ Change the version of python that is required.
         * It's because all minor versions are *supposed* to work together, so you typically only enforce "3.12.x", or "3.5.x", etc. And pyproject.toml defines your *global (repo/project) needs*, while the ".python-version" defines your *local wants*. If you want to play with 3.12.3, or 3.12.8, it's totally up to you. But uv will enforce the global requirement while letting you set the local environment as long as it still follows the law of pyproject.toml.
 0. ```uv sync```.
     * ```uv.lock``` should now be updated.
+
+## Adding Packages
+This is the equivalent of ```pip install <package>```.
+
+```
+uv add <package_0> <package_1>
+```
+
+This will also create a uv.lock file.
+
+See dependency tree.
+```
+uv tree
+```
+
+## Removing Packages
+This is the equivalent of ```pip uninstall <package>``` except that this also uninstalls the unneeded dependencies instead of just the base package. TBD on whether it intelligently understands whether a library is needed just as a dependency or whether you also need it for something else (probably yes - should be what the lock file is for).
+
+```
+uv remove <package>
+```
+
+
+## Running
+
+Run a python file using the environment from terminal.
+```
+uv run main.py
+```
+
+If there isn't a local virtual environment, then this will automatically make one and install the needed packages and then run it.
+
+Create a virtual environment with the necessary python version and packages installed based on all the settings files.
+```
+uv synch
+```
+
