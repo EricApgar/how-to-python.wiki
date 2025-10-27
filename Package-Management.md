@@ -13,6 +13,8 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 tbd
 ```
 
+---
+
 Create a config file to stop uv from auto-downloading python when you reference a version it doesn't have.
 ```
 # Disable automatic interpreter downloads
@@ -21,7 +23,6 @@ python-downloads = "manual"
 # (Optional) prefer system Pythons over uv-managed ones
 python-preference = "system"
 ```
-
 
 ---
 
