@@ -125,3 +125,5 @@ Create a virtual environment with the necessary python version and packages inst
 uv synch
 ```
 
+## Space Saving
+Something about how uv tracks packages at a global level, so if you have 5 virtual environments all with pytorch but at the same version, uv uses the same package instead across all of them instead of installing a copy of pytorch at each virtual environment (which saves tons of space on your system).
