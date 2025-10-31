@@ -3,14 +3,17 @@ Effectively dealing with the worst part of Python.
 # uv
 I'm trying out this package manager.
 
-## Windows
+## Installation
+Instructions [here](https://docs.astral.sh/uv/getting-started/installation/).
+
+### Windows
 ```
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-## Linux
+### Linux
 ```
-tbd
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 ---
