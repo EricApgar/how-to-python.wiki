@@ -3,6 +3,8 @@ Effectively dealing with the worst part of Python.
 # uv
 I'm trying out this package manager.
 
+Before you start using uv, **make sure that you do not have pyenv installed**. It can cause problems with the activation of virtual environments. See [here](https://github.com/astral-sh/uv/issues/12544) for details. uv replaces pyenv in all functions so you shouldn't need pyenv.
+
 ## Installation
 Instructions [here](https://docs.astral.sh/uv/getting-started/installation/).
 
