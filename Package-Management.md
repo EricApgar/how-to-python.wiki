@@ -18,7 +18,8 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 ---
 
-Create a config file to stop uv from auto-downloading python when you reference a version it doesn't have.
+### Stop uv from auto-downloading Python versions
+When you reference a version it doesn't have.
 
 Create a config file located here:
 
