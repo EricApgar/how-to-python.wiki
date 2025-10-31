@@ -28,6 +28,7 @@ Create a config file located here:
 
 ### Linux
 ```~/.config/uv/uv.toml```
+Make sure to show hidden files.
   
   
 Contents:  
