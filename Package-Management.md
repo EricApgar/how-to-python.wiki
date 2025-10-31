@@ -27,8 +27,8 @@ Create a config file located here:
 ```%APPDATA%\uv\uv.toml```
 
 ### Linux
-```~/.config/uv/uv.toml```  
-Make sure to show hidden files.
+Make sure to show hidden files to see the ```.config``` folder.
+```~/.config/uv/uv.toml```
   
   
 Contents:  
