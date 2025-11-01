@@ -21,11 +21,10 @@ I'm trying out this package manager.
 | ```uv remove <package name>``` | Remove a package. |
 | ```uv sync``` | Synchronize environment with pyproject.toml settings. |
 | ```uv tree``` | See dependency tree. |
----
-
-Before you start using uv, **make sure that you do not have pyenv installed**. It can cause problems with the activation of virtual environments. See [here](https://github.com/astral-sh/uv/issues/12544) for details. uv replaces pyenv in all functions so you shouldn't need pyenv.
 
 ## Installation
+Before you start using uv, **make sure that you do not have pyenv installed**. It can cause problems with the activation of virtual environments. See [here](https://github.com/astral-sh/uv/issues/12544) for details. uv replaces pyenv in all functions so you shouldn't need pyenv.
+
 Instructions [here](https://docs.astral.sh/uv/getting-started/installation/).
 
 ### Windows
