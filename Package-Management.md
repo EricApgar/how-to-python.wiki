@@ -7,7 +7,7 @@ I'm trying out this package manager.
 
 | Command | Action |
 |-|-|
-| uv init | Initialize a repo. Run inside repo. |
+| ```uv init``` | Initialize a repo. Run inside repo. |
 | --app | As an application. |
 | --lib | As a library. |
 |||
