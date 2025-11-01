@@ -131,9 +131,9 @@ PyTorch can be installed in two ways:
 0. Without the CUDA binaries.
     * Still useful, but if you can't use the GPU then why bother.
 
-The version *without* CUDA exists on pypi and can be installed normally with ```uv add torch```/```pip install torch```. But the CUDA capable version is tracked on PyTorch's website. To access it, you have to add an "extra index" that basically tells your installed to "go look here for packages first".
+The version *without* CUDA exists on pypi and can be installed normally with ```uv add torch```/```pip install torch```. But the CUDA capable version is tracked on PyTorch's website. To access it, you have to add an "extra index" that basically tells your installed to "go look here for packages first". In a ```requirements.txt``` file, this would have a line like this at the top: ```--extra-index-url https://download.pytorch.org/whl/cu130```.
 
-uv has a 
+uv, however, has a specific method of handling extra indexes that can cause problems here. Let's say you attempted to add PyTorch with CUDA to your project via uv. In uv, ```uv add torch torchvision --extra-index-url https://download.pytorch.org/whl/cu130``` puts the PyTorch index ahead of PyPI for resolution. uv’s default index strategy is first-index: for any package name that appears on the first index found, uv will try to install from that index and stop looking elsewhere (to prevent dependency-confusion, docs [here](https://docs.astral.sh/uv/concepts/indexes/)). Sometimes, this can *expose* another library (i.e. the library is tracked at the location pointed to by the index) that has restrictions that aren't compatible with your setup and cause an error. For example, when I tried to add pytorch via ```uv add ...```, it happened to *expose* the ```markupsafe``` library (which apparently is a normal dependency of pytorch) but the exposed version needed Python 3.13 and I was running 3.12 in my virtual environment, so uv errored out saying there was an incompatibility.
 
 ## Removing Packages
 This is the equivalent of ```pip uninstall <package>``` except that this also uninstalls the unneeded dependencies instead of just the base package. TBD on whether it intelligently understands whether a library is needed just as a dependency or whether you also need it for something else (probably yes - should be what the lock file is for).
