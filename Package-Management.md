@@ -4,6 +4,14 @@ Effectively dealing with the worst part of Python.
 I'm trying out this package manager.
 
 ## Key Command List
+
+| Command | Action |
+|-|-|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
 ```
 uv init  # Initialize a repo.
     --app  # As application.
