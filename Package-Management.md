@@ -121,6 +121,20 @@ See dependency tree.
 uv tree
 ```
 
+### PyTorch
+Installing PyTorch is a special case, both by itself and additionally because of uv. 
+
+PyTorch can be installed in two ways:
+1. With the CUDA binaries.
+    * The CUDA binaries let you use the GPU.
+    * This is almost always the version that you typically need.
+0. Without the CUDA binaries.
+    * Still useful, but if you can't use the GPU then why bother.
+
+The version *without* CUDA exists on pypi and can be installed normally with ```uv add torch```/```pip install torch```. But the CUDA capable version is tracked on PyTorch's website. To access it, you have to add an "extra index" that basically tells your installed to "go look here for packages first".
+
+uv has a 
+
 ## Removing Packages
 This is the equivalent of ```pip uninstall <package>``` except that this also uninstalls the unneeded dependencies instead of just the base package. TBD on whether it intelligently understands whether a library is needed just as a dependency or whether you also need it for something else (probably yes - should be what the lock file is for).
 
