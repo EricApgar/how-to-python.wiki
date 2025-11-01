@@ -8,14 +8,14 @@ I'm trying out this package manager.
 | Command | Action |
 |-|-|
 | ```uv init``` | Initialize a repo. Run inside repo. |
-| ```--app``` | As an application. |
-| ```--lib``` | As a library. |
+| ```--app``` | ...as an application. |
+| ```--lib``` | ...as a library. |
 |||
 | ```uv python list --all-versions``` | List available versions of Python. |
 | ```uv python install <version>``` | Install specific version of Python. |
 | ```uv venv <env name>``` | Create a new virtual environment. |
-| ```--python <version>``` | With this version of Python. |
-| ```--prompt <name>``` | With this env name in the shell. |
+| ```--python <version>``` | ...with this version of Python. |
+| ```--prompt <name>``` | ...with this env name in the shell. |
 |||
 | ```uv add <package name>``` | Add a package. |
 | ```uv remove <package name>``` | Remove a package. |
