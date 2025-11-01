@@ -40,7 +40,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ---
 
 ### Stop uv from auto-downloading Python versions
-When you reference a version it doesn't have.
+By default, uv will automatically download and install a needed version of Python (for example if you clone a repo and want to set up a virtual environment that reflects the repo requirements). I don't like behavior that automatically downloads applications to my system. I prefer it to error out and then tell me that it requires something which I then decide to download.
 
 Create a config file located here:
 
@@ -61,7 +61,7 @@ python-downloads = "manual"
 python-preference = "system"
 ```
 
----
+## Usage
 
 List versions of Python uv can install.  
 It shows you where the version of python is if you already have it installed on your machine which is nice.
