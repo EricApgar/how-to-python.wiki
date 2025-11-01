@@ -176,6 +176,8 @@ torchvision = { index = "pytorch-cu130" }
 
 This sets up a specific link for a specific set of packages and let's the extra index only apply to the PyTorch packages. It's a bit wordy, but it makes a very explicit connection.
 
+Be sure to still add ```--extra-index-url https://download.pytorch.org/whl/cu130``` to your ```requirements.txt```.
+
 ## Removing Packages
 This is the equivalent of ```pip uninstall <package>``` except that this also uninstalls the unneeded dependencies instead of just the base package. TBD on whether it intelligently understands whether a library is needed just as a dependency or whether you also need it for something else (probably yes - should be what the lock file is for).
 
