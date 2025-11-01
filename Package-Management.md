@@ -10,6 +10,7 @@ I'm trying out this package manager.
 | uv init | Initialize a repo. Run inside repo. |
 | --app | As an application. |
 | --lib | As a library. |
+|||
 | uv python list --all-versions | List available versions of Python. |
 | uv python install \<version> | Install specific version of Python. |
 | uv venv \<env name> | Create a new virtual environment. |
