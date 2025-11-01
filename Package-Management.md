@@ -1,5 +1,15 @@
 Effectively dealing with the worst part of Python.
 
+## Why use a package manager?
+Normal progression of working in Python:
+1. Installing whatever you need directly into system Python.
+    * Pure chaos.
+0. Thinking Anaconda is a good idea.
+    * Someone installing packages for you is never the solution. 
+0. Virtual Environments.
+    * The perfect way for switching between different setups for different projects.
+0. 
+
 # uv
 I'm trying out this package manager.
 
