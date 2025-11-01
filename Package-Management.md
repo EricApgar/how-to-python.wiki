@@ -16,6 +16,7 @@ I'm trying out this package manager.
 | uv venv \<env name> | Create a new virtual environment. |
 | --python \<version> | With this version of Python. |
 | --prompt \<name> | With this env name in the shell. |
+|||
 | uv add \<package name> | Add a package. |
 | uv remove \<package name> | Remove a package. |
 | uv sync | Synchronize environment with pyproject.toml settings. |
