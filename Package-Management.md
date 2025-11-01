@@ -8,7 +8,11 @@ Normal progression of working in Python:
     * Someone installing packages for you is never the solution. 
 0. Virtual Environments.
     * The perfect way for switching between different setups for different projects.
-0. 
+0. Clean local imports requiring ```pyproject.toml```.
+    * There is one way to import local packages cleanly.
+    * ```pyproject.toml``` now "required".
+0. Might as well use uv.
+    * Given that we're starting to add files and structure to manage our repo and environments effectively, and uv uses a lot of this framework, it's a smaller jump to use uv than it was when all we had was a ```requirements.txt``` file.
 
 # uv
 I'm trying out this package manager.
