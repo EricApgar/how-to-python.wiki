@@ -11,7 +11,7 @@ I'm trying out this package manager.
 | --app | As an application. |
 | --lib | As a library. |
 | uv python list --all-versions | List available versions of Python. |
-| uv python install <version> | Install specific version of Python. |
+| uv python install \<version> | Install specific version of Python. |
 | uv venv <env name> | Create a new virtual environment. |
 | --python <version> | With this version of Python. |
 | --prompt <name> | With this env name in the shell. |
