@@ -21,24 +21,7 @@ I'm trying out this package manager.
 | ```uv remove <package name>``` | Remove a package. |
 | ```uv sync``` | Synchronize environment with pyproject.toml settings. |
 | ```uv tree``` | See dependency tree. |
-
-```
-uv init  # Initialize a repo.
-    --app  # As application.
-    --lib  # As library.
-uv python list --all-versions  # List available versions of python.
-uv python install <python version>  # Install a version of python.
-uv venv <env name>
-    --python <python version>  # Specify python version.
-    --prompt <shell env name>  # Specify env name in shell.
-uv add <name of package>  # Add a package.
-uv remove <name of package>  # Remove a package.
-uv sync  # Synchronize environment with pyproject.toml settings.
-uv tree  # See dependency tree.
-
-```
-
-
+---
 
 Before you start using uv, **make sure that you do not have pyenv installed**. It can cause problems with the activation of virtual environments. See [here](https://github.com/astral-sh/uv/issues/12544) for details. uv replaces pyenv in all functions so you shouldn't need pyenv.
 
