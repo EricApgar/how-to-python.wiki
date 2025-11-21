@@ -25,7 +25,7 @@ uv add "https://github.com/you/custom-package/releases/download/v0.1.0/media_too
 
 ## ChatGPT
 
-## 1. `uv add "https://github.com/you/media-tools.git" --tag v0.1.0`
+### 1. `uv add "https://github.com/you/media-tools.git" --tag v0.1.0`
 
 **What uv does:**
 
