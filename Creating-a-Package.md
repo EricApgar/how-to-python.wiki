@@ -25,7 +25,11 @@ uv add "https://github.com/you/custom-package/releases/download/v0.1.0/media_too
 
 ## ChatGPT
 
-### 1. `uv add "https://github.com/you/media-tools.git" --tag v0.1.0`
+### 1. Release Tag
+
+```
+uv add "https://github.com/you/media-tools.git" --tag v0.1.0
+```
 
 **What uv does:**
 
@@ -45,11 +49,9 @@ uv add "https://github.com/you/custom-package/releases/download/v0.1.0/media_too
 
 Think: **“Pull the whole project and build it for me.”**
 
----
+### 2. Wheel File
 
-## 2.
-
-```bash
+```
 uv add "https://github.com/you/media-tools/releases/download/v0.1.0/media_tools-0.1.0-py3-none-any.whl"
 ```
 
