@@ -24,13 +24,6 @@ uv add "https://github.com/you/custom-package/releases/download/v0.1.0/media_too
 ```
 
 ## ChatGPT
-Totally fair to ask for a simpler version — let’s strip it down.
-
-You’re in **new-repo** and you want to depend on **media-tools**.
-
-Here’s what each command *really* means for **new-repo**:
-
----
 
 ## 1. `uv add "https://github.com/you/media-tools.git" --tag v0.1.0`
 
