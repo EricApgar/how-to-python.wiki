@@ -1,21 +1,25 @@
 Effectively dealing with the worst part of Python.
 
 ## Why use a package manager?
-Normal progression of working in Python:
-1. Installing whatever you need directly into system Python.
-    * Pure chaos.
+Normal progression of working in Python and installing 3rd party packages/libraries:
+
+1. Install whatever you need directly into the system Python.
+    * Pure chaos, as this just adds libraries to your single available environment without regards as to version conflicts or whether the specific project you're working on needs them.
 0. Thinking Anaconda is a good idea.
-    * Someone installing packages for you is never the solution. 
+    * Someone else installing and trying to manage packages for you is never the solution. 
 0. Virtual Environments.
     * The perfect way for switching between different setups for different projects.
+    * Manage these with pip and keep careful track of the installed libraries with ```requirements.txt```.
 0. Clean local imports requiring ```pyproject.toml```.
-    * There is one way to import local packages cleanly.
-    * ```pyproject.toml``` now "required".
-0. Might as well use uv.
-    * Given that we're starting to add files and structure to manage our repo and environments effectively, and uv uses a lot of this framework, it's a smaller jump to use uv than it was when all we had was a ```requirements.txt``` file.
+    * At some point during the typhoon of managing local imports, you will find yourself shipwrecked and washed upon the beach [here](https://stackoverflow.com/questions/14132789/relative-imports-for-the-billionth-time).
+    * There is only one *good* way to import local packages (i.e. classes from another file within your repo) cleanly: install the project itself into the environment which gives you clean access to the elements within your project.
+    * ```pyproject.toml``` is now "required".
+0. Might as well use Astral ```uv```.
+    * Given that we're starting to add files and structure to manage our repo and environments effectively, and ```uv``` uses a lot of this framework, it's a smaller jump to use uv than it was when all we had was a ```requirements.txt``` file.
+    * It works on Linux and Windows, and it manages Python versions as well as virtual environments which means no split instructions for working with pyenv on Linux but not on Windows, etc.
 
 # uv
-I'm trying out this package manager.
+uv is a Python package manager that also manages python itself and virtual environments. So far, I like it. There's definitely a learning curve, and it enforces some things strictly which can cause frustrating errors, but ultimately I think it does a better job at this than other tools I've come across.
 
 ## Key Command List
 
@@ -54,7 +58,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 ---
 
 ### Stop uv from auto-downloading Python versions
-By default, uv will automatically download and install a needed version of Python (for example if you clone a repo and want to set up a virtual environment that reflects the repo requirements). I don't like behavior that automatically downloads applications to my system. I prefer it to error out and then tell me that it requires something which I then decide to download.
+By default, uv will automatically download and install a needed version of Python (for example if you clone a repo and want to set up a virtual environment that reflects the repo requirements). I don't like behavior that automatically downloads applications to my system. I prefer it to error out and then tell me that it requires something which I then decide to download or not.
 
 Create a config file located here:
 
