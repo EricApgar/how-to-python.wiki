@@ -39,6 +39,7 @@ uv is a Python package manager that also manages python itself and virtual envir
 | ```uv remove <package name>``` | Remove a package. |
 | ```uv sync``` | Synchronize environment with pyproject.toml settings. |
 | ```uv tree``` | See dependency tree. |
+| ```uv build``` | Build as a package. |
 
 ## Installation
 Before you start using uv, **make sure that you do not have pyenv installed**. It can cause problems with the activation of virtual environments. See [here](https://github.com/astral-sh/uv/issues/12544) for details. uv replaces pyenv in all functions so you shouldn't need pyenv.
