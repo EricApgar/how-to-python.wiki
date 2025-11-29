@@ -215,7 +215,7 @@ If there isn't a local virtual environment, then this will automatically make on
 
 Create a virtual environment with the necessary python version and packages installed based on all the settings files.
 ```
-uv synch
+uv sync
 ```
 
 ## Space Saving
