@@ -159,6 +159,13 @@ See dependency tree.
 uv tree
 ```
 
+### Adding Optional Packages
+Add dependencies but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
+```
+uv add <lib-1> <lib-2> --optional <tag>
+```
+User would install this optional set of libraries with ```uv add lib[tag]```.
+
 ### PyTorch
 Installing PyTorch is a special case, both by itself and additionally because of uv. 
 
