@@ -39,6 +39,8 @@ uv is a Python package manager that also manages python itself and virtual envir
 | ```TBD``` | Update an already added package to a newer version. |
 | ```uv remove <package name>``` | Remove a package. |
 | ```uv sync``` | Synchronize environment with pyproject.toml settings. |
+| ```uv sync --active``` | Synchronize currently active environment with pyproject.toml settings. |
+| ```uv sync --active --extra <optional tag>``` | Synchronize currently active environment with optional settings. |
 | ```uv tree``` | See dependency tree. |
 | ```uv build``` | Build as a package. |
 
