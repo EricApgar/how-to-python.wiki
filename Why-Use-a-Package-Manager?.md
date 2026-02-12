@@ -26,3 +26,8 @@ The following is the normal progression of working in Python and installing 3rd 
     * It installs libraries into virtual environments more intelligently - libraries that are common in version across virtual environments are installed once at a system level instead of in every virtual environment which cuts down on size and install time.
     * Life is definitely more complex from the early days, and there's more hoops to jump through initially, but that's because you're doing more. And ultimately you save so much time and headache working with uv.
     * Life is good again.
+
+## What to do?
+Create a [template](https://github.com/EricApgar/template) repo that has all the uv required files (most importantly the ```pyproject.toml```) so that you have a solid starting point for every new repo. Edit the .toml as needed hit the ground running with uv.
+
+uv is lightweight and can install on Raspberry Pi's, Windows, Linux, basically anywhere. It does everything well and works very consistently.
