@@ -115,6 +115,15 @@ uv venv <env name> --python <python version> --prompt <env name in shell prompt>
 uv venv .venv --python 3.12.7 --prompt my-env
 ```
 
+### Install the requirements (as laid forth by the ```pyproject.toml```) into the virtual environment.
+```uv sync```
+
+If someone wants to use pip, the ```requirements.txt``` file should just have ```-e .``` in it (and maybe extra indexes???). 
+```pip install -r -requirements.txt```  
+
+If someone wants to use pip but there are optional dependencies (have to bypass ```requirements.txt```):  
+```pip install -e ".[<opt-tag>]"```  
+
 ## Change the version of python that is required
 1. Adjust the python version specified in ```pyproject.toml```.
     * ```requires-python = "==3.12.*"```
@@ -124,13 +133,13 @@ uv venv .venv --python 3.12.7 --prompt my-env
 0. ```uv sync```.
     * ```uv.lock``` should now be updated.
 
-# Adding Packages
-This is the equivalent of ```pip install <package>```.
+# Adding Libraries
+Adding libraries with uv vs. pip.
 
 ## Add a Library
-```
-uv add <lib-1>
-```
+```uv add <lib>```
+```uv add <lib>[<opt-tag>]```
+
 
 ## Add a Library from a GitHub Repo
 
@@ -149,7 +158,7 @@ with optional dependencies:
 * uv can infer the name of the library or you can pass it explicitly.
     * Passing it explicitly matters more when you have an optional install (I think it's required in this case).
 
-### pip equivalent
+### pip Equivalents
 ```pip install git+https://github.com/YOURORG/REPO.git@<release-tag>```  
 ```pip install "<lib-name> @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
 ```pip install "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
@@ -163,10 +172,7 @@ I want to add these libraries to my project as an optional install for users (th
 ```
 uv add <lib-1> <lib-2> --optional <tag>
 ```
-For a custom library:  
-```
-
-```
+Alternatively, edit the ```pyproject.toml``` directly and create the optional dependencies section.
 
 ### Add a Library with Optional Dependencies *to* your Project
 I want to add this library with its optional dependency to my project.
