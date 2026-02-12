@@ -127,31 +127,33 @@ uv venv .venv --python 3.12.7 --prompt my-env
 # Adding Packages
 This is the equivalent of ```pip install <package>```.
 
-## Add a Standard Library
+## Add a Library
 ```
-uv add <package_0> <package_1>
+uv add <lib-1>
 ```
 
 ## Add a Library from a GitHub Repo
 
 ### At Latest Release
-```
-uv add git+https://github.com/YOURORG/REPO.git
-```
+```uv add git+https://github.com/YOURORG/REPO.git```
+
 ### At Specific Release
-```
-uv add git+https://github.com/YOURORG/REPO.git@<release-tag>
-```
-**or**  
-```
-uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>
-```
-Supposedly uv handles an explicit tag more appropriately.  
-**or**  
-```
-uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>
-```
-uv can infer the name of the library or you can pass it explicitly. Passing it explicitly matters more when you have an optional install.
+```uv add git+https://github.com/YOURORG/REPO.git@<release-tag>```
+```uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>```
+```uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>```
+with optional dependencies:
+```uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```
+```uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```
+
+* Supposedly uv handles an explicit tag more appropriately, but I've seen it work fine with the ```@<release-tag>``` notation.
+* uv can infer the name of the library or you can pass it explicitly.
+    * Passing it explicitly matters more when you have an optional install (I think it's required in this case).
+
+### pip equivalent
+```pip install git+https://github.com/YOURORG/REPO.git@<release-tag>```
+```pip install "<lib-name> @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```
+```pip install "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```
+```pip install "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```
 
 ## Adding Optional Packages
 Add dependencies for your project but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
