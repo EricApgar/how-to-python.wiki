@@ -141,7 +141,7 @@ uv add <lib-1>
 ```uv add git+https://github.com/YOURORG/REPO.git@<release-tag>```  
 ```uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>```  
 ```uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>```  
-with optional dependencies:
+with optional dependencies:  
 ```uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
 ```uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
 
