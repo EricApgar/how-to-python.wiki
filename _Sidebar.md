@@ -1,1 +1,2 @@
-[Package Management](https://github.com/EricApgar/how-to-python/wiki/Package-Management)
+[Why Use a Package Manager?](https://github.com/EricApgar/how-to-python/wiki/Why-Use-a-Package-Manager%3F)  
+[Package Management with uv](https://github.com/EricApgar/how-to-python/wiki/Package-Management)
