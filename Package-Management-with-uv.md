@@ -138,22 +138,22 @@ uv add <lib-1>
 ```uv add git+https://github.com/YOURORG/REPO.git```
 
 ### At Specific Release
-```uv add git+https://github.com/YOURORG/REPO.git@<release-tag>```
-```uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>```
-```uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>```
+```uv add git+https://github.com/YOURORG/REPO.git@<release-tag>```  
+```uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>```  
+```uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>```  
 with optional dependencies:
-```uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```
-```uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```
+```uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
+```uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
 
 * Supposedly uv handles an explicit tag more appropriately, but I've seen it work fine with the ```@<release-tag>``` notation.
 * uv can infer the name of the library or you can pass it explicitly.
     * Passing it explicitly matters more when you have an optional install (I think it's required in this case).
 
 ### pip equivalent
-```pip install git+https://github.com/YOURORG/REPO.git@<release-tag>```
-```pip install "<lib-name> @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```
-```pip install "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```
-```pip install "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```
+```pip install git+https://github.com/YOURORG/REPO.git@<release-tag>```  
+```pip install "<lib-name> @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
+```pip install "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
+```pip install "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
 
 ## Adding Optional Packages
 Add dependencies for your project but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
