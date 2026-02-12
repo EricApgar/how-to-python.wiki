@@ -150,28 +150,51 @@ Change the version of python that is required.
 0. ```uv sync```.
     * ```uv.lock``` should now be updated.
 
-## Adding Packages
+# Adding Packages
 This is the equivalent of ```pip install <package>```.
 
+## Add a Standard Library
 ```
 uv add <package_0> <package_1>
 ```
 
+## Add a Library from a GitHub Repo
+
+### At Latest Release
+```
+uv add git+https://github.com/YOURORG/REPO.git
+```
+### At Specific Release
+```
+uv add git+https://github.com/YOURORG/REPO.git@<release-tag>
+```
+**or**
+```
+uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>
+```
+Supposedly uv handles an explicit tag more appropriately.
+**or**
+```
+uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>
+```
+uv can infer the name of the library or you can pass it explicitly. Passing it explicitly matters more when you have an optional install.
+
+
 This will also create a uv.lock file.
 
-See dependency tree.
-```
-uv tree
-```
+## Adding Optional Packages
+Add dependencies for your project but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
 
-### Adding Optional Packages
-Add dependencies but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
+### Developer
+I'm creating a project that needs lib-1 and lib-2 but only as optional installs 
 ```
 uv add <lib-1> <lib-2> --optional <tag>
 ```
+
+### User
 User would install this optional set of libraries with ```uv add lib[tag]```.
 
-### PyTorch
+## PyTorch
 Installing PyTorch is a special case, both by itself and additionally because of uv. 
 
 PyTorch can be installed in two ways:
