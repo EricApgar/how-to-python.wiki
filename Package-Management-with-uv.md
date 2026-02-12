@@ -142,31 +142,40 @@ uv add git+https://github.com/YOURORG/REPO.git
 ```
 uv add git+https://github.com/YOURORG/REPO.git@<release-tag>
 ```
-**or**
+**or**  
 ```
 uv add git+https://github.com/YOURORG/REPO.git --tag <release-tag>
 ```
-Supposedly uv handles an explicit tag more appropriately.
-**or**
+Supposedly uv handles an explicit tag more appropriately.  
+**or**  
 ```
 uv add "<lib-name> @ git+https://github.com/YOURORG/REPO.git" --tag <release-tag>
 ```
 uv can infer the name of the library or you can pass it explicitly. Passing it explicitly matters more when you have an optional install.
 
-
-This will also create a uv.lock file.
-
 ## Adding Optional Packages
 Add dependencies for your project but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
 
-### Developer
-I'm creating a project that needs lib-1 and lib-2 but only as optional installs 
+### Create Optional Dependencies *for* your Project
+I want to add these libraries to my project as an optional install for users (they will be added to the pyproject.toml file under an optional dependency block). E.g. I'm building a library, and I want the user of my library to be able to install it with different optional dependencies.
 ```
 uv add <lib-1> <lib-2> --optional <tag>
 ```
+For a custom library:  
+```
 
-### User
-User would install this optional set of libraries with ```uv add lib[tag]```.
+```
+
+### Add a Library with Optional Dependencies *to* your Project
+I want to add this library with its optional dependency to my project.
+```
+uv add lib[tag]
+```
+For a custom library:
+```
+uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>
+uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>
+```
 
 ## PyTorch
 Installing PyTorch is a special case, both by itself and additionally because of uv. 
