@@ -28,24 +28,24 @@ uv is a Python package manager that also manages python itself and virtual envir
 | ```uv tree``` | See dependency tree. |
 | ```uv build``` | Build as a package. |
 
-## Installation
+# Installation
 Before you start using uv, **make sure that you do not have pyenv installed**. It can cause problems with the activation of virtual environments. See [here](https://github.com/astral-sh/uv/issues/12544) for details. uv replaces pyenv in all functions so you shouldn't need pyenv.
 
 Instructions [here](https://docs.astral.sh/uv/getting-started/installation/).
 
-### Windows
+## Windows
 ```
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-### Linux
+## Linux
 ```
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 ---
 
-### Stop uv from auto-downloading Python versions
+## Stop uv from auto-downloading Python versions
 By default, uv will automatically download and install a needed version of Python (for example if you clone a repo and want to set up a virtual environment that reflects the repo requirements). I don't like behavior that automatically downloads applications to my system. I prefer it to error out and then tell me that it requires something which I then decide to download or not.
 
 Create a config file located here:
@@ -67,8 +67,10 @@ python-downloads = "manual"
 python-preference = "system"
 ```
 
-## Usage
+# Usage
+The different things you use uv for.
 
+## Manage Python
 List versions of Python uv can install.  
 It shows you where the version of python is if you already have it installed on your machine which is nice.
 ```
@@ -87,7 +89,8 @@ uv python find <python version> --system
 uv python find 3.12.1 --system
 ```
 
-Initialize a project (i.e. after cloning a repo, set up the project for management).  
+## Initialize a project
+(i.e. after cloning a repo, set up the project for management).  
 In the repo top level...
 ```
 uv init
@@ -103,18 +106,7 @@ For creating a library (something is intended to be packaged and shared with a b
 uv init --lib
 ```
 
-### TODO: What lib vs app actually changes in generated files.
-
-uv will create the following files:
-```
-├── .gitignore
-├── .python-version
-├── README.md
-├── main.py
-└── pyproject.toml
-```
-
-Create a virtual environment.
+## Create a Virtual Environment
 ```
 uv venv <env name> --python <python version>
 uv venv .venv --python 3.12.1
@@ -123,7 +115,7 @@ uv venv <env name> --python <python version> --prompt <env name in shell prompt>
 uv venv .venv --python 3.12.7 --prompt my-env
 ```
 
-Change the version of python that is required.
+## Change the version of python that is required
 1. Adjust the python version specified in ```pyproject.toml```.
     * ```requires-python = "==3.12.*"```
 0. ```uv python pin 3.12.5 ``` to update the ```.python-version``` file.
@@ -214,27 +206,16 @@ This sets up a specific link for a specific set of packages and let's the extra 
 
 Be sure to still add ```--extra-index-url https://download.pytorch.org/whl/cu130``` to your ```requirements.txt```.
 
-## Removing Packages
+# Removing Packages
 This is the equivalent of ```pip uninstall <package>``` except that this also uninstalls the unneeded dependencies instead of just the base package. TBD on whether it intelligently understands whether a library is needed just as a dependency or whether you also need it for something else (probably yes - should be what the lock file is for).
 
 ```
 uv remove <package>
 ```
 
-
-## Running
-
-Run a python file using the environment from terminal.
-```
-uv run main.py
-```
-
-If there isn't a local virtual environment, then this will automatically make one and install the needed packages and then run it.
+# Running
 
 Create a virtual environment with the necessary python version and packages installed based on all the settings files.
 ```
 uv sync
 ```
-
-## Space Saving
-Something about how uv tracks packages at a global level, so if you have 5 virtual environments all with pytorch but at the same version, uv uses the same package instead across all of them instead of installing a copy of pytorch at each virtual environment (which saves tons of space on your system).
