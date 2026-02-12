@@ -1,3 +1,5 @@
+Effectively dealing with the worst part of Python.
+
 The following is the normal progression of working in Python and installing 3rd party packages/libraries as you slowly gain more experience with Python:
 
 1. Install whatever you need directly into the system Python.
