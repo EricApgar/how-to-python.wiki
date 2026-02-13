@@ -153,7 +153,7 @@ Adding libraries with uv vs. pip.
 
 with optional dependencies:  
 ```uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
-```uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
+```uv add "<lib-name>[<opt-tag-1>,<opt-tag-2>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>```  
 
 * Supposedly uv handles an explicit tag more appropriately, but I've seen it work fine with the ```@<release-tag>``` notation.
 * uv can infer the name of the library or you can pass it explicitly.
