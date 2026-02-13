@@ -137,7 +137,7 @@ If someone wants to use pip but there are optional dependencies (have to bypass 
 Adding libraries with uv vs. pip.
 
 ## Add a Library
-```uv add <lib>```
+```uv add <lib>```  
 ```uv add <lib>[<opt-tag>]```
 
 
