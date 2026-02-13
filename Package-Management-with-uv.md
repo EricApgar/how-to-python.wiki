@@ -165,7 +165,7 @@ with optional dependencies:
 ```pip install "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
 ```pip install "<lib-name>[<opt-tag-1>,<opt-tag-2>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
 
-## Adding Optional Packages
+## Handling Optional Packages
 Add dependencies for your project but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
 
 ### Create Optional Dependencies *for* your Project
