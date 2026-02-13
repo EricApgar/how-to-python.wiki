@@ -186,6 +186,21 @@ uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <
 uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>
 ```
 
+### Managing Virtual Environments with Optional Dependencies
+uv makes it very easy to quickly shift between sets of optional dependencies for a virtual environment.
+
+Activate your virtual environment (uv defaults to looking for ".venv" if you explicitly don't have one active).
+
+Sync environment to set of optional dependencies.
+```
+uv sync --extra <tag>
+```
+
+...back to base dependencies.
+```
+uv sync
+```
+
 ## PyTorch
 Installing PyTorch is a special case, both by itself and additionally because of uv. 
 
