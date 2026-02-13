@@ -163,7 +163,7 @@ with optional dependencies:
 ```pip install git+https://github.com/YOURORG/REPO.git@<release-tag>```  
 ```pip install "<lib-name> @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
 ```pip install "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
-```pip install "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
+```pip install "<lib-name>[<opt-tag-1>,<opt-tag-2>] @ git+https://github.com/YOURORG/REPO.git@<release-tag>"```  
 
 ## Adding Optional Packages
 Add dependencies for your project but under an optional umbrella. Allows the user to install the library with a specific set of dependencies.
