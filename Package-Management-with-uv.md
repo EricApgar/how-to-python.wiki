@@ -185,7 +185,7 @@ uv add lib[tag]
 For a custom library:
 ```
 uv add "<lib-name>[<opt-tag>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>
-uv add "<lib-name>[<opt-tag-1>,<opt-tag-1>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>
+uv add "<lib-name>[<opt-tag-1>,<opt-tag-2>] @ git+https://github.com/YOURORG/REPO.git" --tag <version-tag>
 ```
 
 ### Managing Virtual Environments with Optional Dependencies
@@ -197,7 +197,9 @@ Sync environment to set of optional dependencies.
 ```
 uv sync --extra <tag>
 ```
-
+```
+uv sync --extra <tag-1> --extra <tag-2>
+```
 ...back to base dependencies.
 ```
 uv sync
