@@ -8,25 +8,26 @@ uv is a Python package manager that also manages python itself and virtual envir
 | Command | Action |
 |-|-|
 | ```uv init``` | Initialize a repo. Run inside repo. |
-| ```--app``` | ...as an application. |
-| ```--lib``` | ...as a library. |
+|   ```--app``` | ...as an application. |
+|   ```--lib``` | ...as a library. |
 |||
 | ```uv python list --all-versions``` | List available versions of Python. |
 | ```uv python install <version>``` | Install specific version of Python. |
 | ```uv venv <env name>``` | Create a new virtual environment. |
-| ```--python <version>``` | ...with this version of Python. |
-| ```--prompt <name>``` | ...with this env name in the shell. |
+|   ```--python <version>``` | ...with this version of Python. |
+|   ```--prompt <name>``` | ...with this env name in the shell. |
 |||
 | ```uv add <package>``` | Add a package. |
-| ```uv sync --upgrade-package <package>``` | Update an already added package to latest version. |
-| ```uv sync --upgrade-package <package>==<version>``` | Update an already added package to a specific version. |
-| ```uv add <package>``` | Update github tracked package to latest version. |
 | ```uv remove <package>``` | Remove a package. |
-| ```uv sync``` | Synchronize environment with pyproject.toml settings. |
-| ```uv sync --extra <tag>``` | Synchronize environment with a set of optional libraries. |
-| ```uv sync --extra <tag 1> --extra <tag 2>``` | Synchronize environment with multiple sets of optional libraries. |
-| ```uv sync --active``` | Synchronize currently active environment with pyproject.toml settings. |
-| ```uv sync --active --extra <tag>``` | Synchronize currently active environment with a set of optional libraries. |
+|||
+| ```uv sync``` | Synchronize pyproject.toml to a virtual environment. |
+|   ```--upgrade-package <package>``` | Update an already added package to latest version. |
+|   ```--upgrade-package <package>==<version>``` | Update an already added package to a specific version. |
+|   ```--extra <tag>``` | Synchronize environment with a set of optional libraries. |
+|   ```--extra <tag 1> --extra <tag 2>``` | Synchronize environment with multiple sets of optional libraries. |
+|   ```--active``` | Synchronize currently active environment with pyproject.toml settings. |
+|   ```--active --extra <tag>``` | Synchronize currently active environment with a set of optional libraries. |
+|||
 | ```uv tree``` | See dependency tree. |
 | ```uv build``` | Build as a package. |
 
